@@ -1,0 +1,34 @@
+BFS Tree Search
+Path: Arad -> Sibiu -> Fagaras -> Bucharest -> Urziceni -> Vaslui
+Cost: 677
+DFS Tree Search
+Path: Arad -> Sibiu -> Rimnicu Vilcea -> Pitesti -> Bucharest -> Urziceni -> Vaslui
+Cost: 645
+BFS Graph Search
+Path: Arad -> Sibiu -> Fagaras -> Bucharest -> Urziceni -> Vaslui
+Cost: 677
+DFS Graph Search
+Path: Arad -> Zerind -> Oradea -> Sibiu -> Fagaras -> Bucharest -> Urziceni -> Vaslui
+Cost: 834
+Best First Graph Search
+Path: Arad -> Sibiu -> Rimnicu Vilcea -> Pitesti -> Bucharest -> Urziceni -> Vaslui
+Cost: 645
+Uniform Cost Search
+Path: Arad -> Sibiu -> Rimnicu Vilcea -> Pitesti -> Bucharest -> Urziceni -> Vaslui
+Cost: 645
+Depth Limited Search
+Path: Arad -> Sibiu -> Fagaras -> Bucharest -> Urziceni -> Vaslui
+Cost: 677
+Iterative Deepening Search
+Depth: 5
+Path: Arad -> Sibiu -> Fagaras -> Bucharest -> Urziceni -> Vaslui
+Cost: 677
+Greedy Best First Search
+Path: Arad -> Sibiu -> Rimnicu Vilcea -> Pitesti -> Bucharest -> Urziceni -> Vaslui
+Cost: 645
+A* Search
+Path: Arad -> Sibiu -> Rimnicu Vilcea -> Pitesti -> Bucharest -> Urziceni -> Vaslui
+Cost: 645
+Recursive Best First Search
+Path: Arad -> Sibiu -> Rimnicu Vilcea -> Pitesti -> Bucharest -> Urziceni -> Vaslui
+Cost: 645
